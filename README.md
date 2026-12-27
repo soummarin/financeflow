@@ -2,6 +2,12 @@
 
 A modern, full-stack personal finance application that helps users track their income/expenses and uses machine learning to identify spending patterns.
 
+## Demo
+
+![Finance dashboard, transactions, categories and spending clusters](docs/demo/demo.gif)
+
+Recorded with the sample data created by `seed.py`.
+
 ## Features
 
 - **User Authentication**: Secure JWT-based login and registration.
